@@ -1,0 +1,31 @@
+@import "tailwindcss";
+.remove-product-blue-btn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background-color: #f1f5f9; /* Neutral slate tint */
+  color: #64748b;            /* Muted text */
+  border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  font-weight: 700;
+  font-size: 13px;
+  cursor: pointer;
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.remove-product-blue-btn svg {
+  width: 16px;
+  height: 16px;
+  transition: transform 0.2s ease;
+}
+
+.remove-product-blue-btn:hover {
+  background-color: #0ea5e9; /* Sky Blue highlight */
+  color: #ffffff;
+  box-shadow: 0 4px 12px rgba(14, 165, 233, 0.2);
+}
+
+.remove-product-blue-btn:hover svg {
+  transform: rotate(90deg); /* Mimics the Add button animation format */
+}
